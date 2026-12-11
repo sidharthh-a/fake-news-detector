@@ -1,23 +1,23 @@
-# 📰 Fake News Detector for Students
+# Fake News Detector for Students
 
 An AI-powered Fake News Detection system built using DistilBERT and deployed via Streamlit Cloud.  
 The model classifies news articles as **Real** or **Fake** based on learned linguistic patterns.
 
 ---
 
-## 🚀 Live Demo
+## Live Demo
 
 🔗 https://fake-news-detector-jfiyyappx5hkqqjewkem6rk.streamlit.app/
 
 ---
 
-## 🤗 Hugging Face Model
+## Hugging Face Model
 
 🔗 https://huggingface.co/sidharth-ai/fake-news-detector
 
 ---
 
-## 🧠 Project Overview
+## Project Overview
 
 This project implements a transformer-based NLP classifier to detect fake news using a fine-tuned **DistilBERT** model.
 
@@ -35,7 +35,7 @@ The final model was deployed using:
 
 ---
 
-## 📊 Model Performance
+## Model Performance
 
 - **Validation Accuracy:** 97.6%  
 - **F1 Score:** 97.5%  
@@ -46,7 +46,7 @@ These results indicate strong classification performance while avoiding overfitt
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
 - Python
 - PyTorch
@@ -58,7 +58,7 @@ These results indicate strong classification performance while avoiding overfitt
 
 ---
 
-## ⚙️ Deployment Architecture
+## Deployment Architecture
 
 User → Streamlit Cloud → Hugging Face Model Hub → DistilBERT Inference
 
@@ -66,7 +66,7 @@ The model is hosted separately from the application, ensuring lightweight GitHub
 
 ---
 
-## ⚠️ Limitations
+## Limitations
 
 - The model performs **linguistic pattern classification**, not real-time fact verification.
 - It does not access live databases or official records.
@@ -77,7 +77,7 @@ This project demonstrates ML classification capabilities, not full fact-checking
 
 ---
 
-## 📌 Future Improvements
+## Future Improvements
 
 - Integration with NewsAPI for real-time cross-checking  
 - Explainable AI features (attention visualization)  
@@ -86,7 +86,7 @@ This project demonstrates ML classification capabilities, not full fact-checking
 
 ---
 
-## 👨‍💻 Author
+## Author
 
 **Sidharth**  
 Machine Learning & NLP Enthusiast  
