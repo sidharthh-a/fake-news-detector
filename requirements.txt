@@ -1,4 +1,4 @@
-streamlit
+streamlit>=1.40
 torch==2.5.1
 transformers
 huggingface_hub
