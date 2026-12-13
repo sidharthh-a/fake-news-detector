@@ -208,6 +208,13 @@ def run_on_sample() -> None:
     st.session_state.result = analyse(EXAMPLES[name])
 
 
+def on_text_edit() -> None:
+    """Drop the example highlight when the text no longer matches the example."""
+    pick = st.session_state.get("sample_pick")
+    if pick and st.session_state.get("news_text", "") != EXAMPLES[pick]:
+        st.session_state.sample_pick = None
+
+
 def clear_all() -> None:
     st.session_state.news_text = ""
     st.session_state.sample_pick = None
@@ -282,6 +289,7 @@ with detect_tab:
         text_input = st.text_area(
             "Paste an article or a headline",
             key="news_text",
+            on_change=on_text_edit,
             height=230,
             placeholder="Paste the headline and a few paragraphs here.",
             label_visibility="collapsed",
