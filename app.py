@@ -125,6 +125,7 @@ st.markdown(
     .step p { margin: 0; font-size: 0.88rem; line-height: 1.55; color: var(--muted); }
 
     section[data-testid="stSidebar"] { border-right: 1px solid var(--line); }
+    [data-testid="stButton"] > button { min-width: 7.5rem; }
     </style>
     """,
     unsafe_allow_html=True,
