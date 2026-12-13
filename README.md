@@ -7,13 +7,13 @@ The model classifies news articles as **Real** or **Fake** based on learned ling
 
 ## Live Demo
 
-🔗 https://fake-news-detector-jfiyyappx5hkqqjewkem6rk.streamlit.app/
+https://fake-news-detector-jfiyyappx5hkqqjewkem6rk.streamlit.app/
 
 ---
 
 ## Hugging Face Model
 
-🔗 https://huggingface.co/sidharth-ai/fake-news-detector
+https://huggingface.co/sidharth-ai/fake-news-detector
 
 ---
 
@@ -21,13 +21,13 @@ The model classifies news articles as **Real** or **Fake** based on learned ling
 
 The app has two tabs.
 
-- **Detect** — paste a headline or article, or press a sample. The verdict card shows the
+- **Detect** — paste a headline or article, or press an example. The result panel shows the
   class, the confidence, and a separate score for both classes. *Raw scores* shows the
   exact numbers, and *Clear* resets the input.
 - **How it works** — the three steps from text to verdict, the model limits, and links.
 
 A sidebar shows the model card and the validation metrics. The page uses a custom
-theme (`.streamlit/config.toml`) with a gradient header and colour-coded result cards.
+theme (`.streamlit/config.toml`) with a light layout and colour-coded result panels.
 
 ---
 
@@ -40,6 +40,15 @@ streamlit run app.py
 
 The model (~260 MB) downloads from the Hugging Face Hub on first start and is cached
 after that. A GPU is used when `torch.cuda.is_available()` is true.
+
+---
+
+## Dependencies
+
+`requirements.txt` does not pin an old torch version. Torch 2.5 and older have no
+wheel for Python 3.13, which runs on Streamlit Cloud. A pinned old torch makes the
+install skip torch, and the app then fails with an `ImportError` from transformers.
+`torch>=2.6` has wheels for Python 3.13.
 
 ---
 
@@ -96,7 +105,7 @@ requirements.txt        Python dependencies
 
 ## Deployment Architecture
 
-User → Streamlit Cloud → Hugging Face Model Hub → DistilBERT Inference
+User -> Streamlit Cloud -> Hugging Face Model Hub -> DistilBERT Inference
 
 The model is hosted separately from the application, ensuring lightweight GitHub deployment and scalable inference.
 
@@ -120,3 +129,10 @@ This project demonstrates ML classification capabilities, not full fact-checking
 - Explainable AI features (attention visualization)
 - Multi-dataset training for better generalization
 - Confidence threshold calibration
+
+---
+
+## Author
+
+**Sidharth**
+Machine Learning & NLP Enthusiast
