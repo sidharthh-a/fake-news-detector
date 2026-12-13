@@ -1,5 +1,5 @@
 streamlit>=1.40
-torch==2.5.1
-transformers
-huggingface_hub
-safetensors
+torch>=2.6
+transformers>=4.46
+huggingface_hub>=0.26
+safetensors>=0.4
