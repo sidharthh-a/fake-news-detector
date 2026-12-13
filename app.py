@@ -290,7 +290,7 @@ with detect_tab:
             f'<p class="meta">{words} words. The first {MAX_TOKENS} tokens are analysed.</p>',
             unsafe_allow_html=True,
         )
-        action_cols = st.columns([1, 1, 2])
+        action_cols = st.columns(2)
         action_cols[0].button(
             "Analyze", type="primary", on_click=run_on_input, use_container_width=True
         )
