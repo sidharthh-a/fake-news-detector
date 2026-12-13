@@ -204,6 +204,7 @@ def run_on_sample() -> None:
     if not name:
         return
     st.session_state.result_error = False
+    st.session_state.news_text = EXAMPLES[name]
     st.session_state.result = analyse(EXAMPLES[name])
 
 
